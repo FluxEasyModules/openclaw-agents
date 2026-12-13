@@ -17,6 +17,7 @@ Use one directive per entry:
 ## Directives
 
 - Prefer concise progress updates during implementation work.
+- In repo FluxEasyModules/EasyModules.NET, always use icon `bi-floppy2` (not `bi-save`) for save actions (standing preference, Loki 2026-12-13).
 
 ## Related
 

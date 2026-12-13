@@ -21,8 +21,8 @@ word: run the startup guide immediately for that session) — guide the user thr
 exactly two steps, each as a
 clickable choice list where the channel supports inline buttons; on channels without
 inline-button support (e.g. webchat), send a numbered list and accept the number as the
-choice — never a wall of full-name options. Run the guide before any other work in that
-session.
+choice — never a wall of full-name options. Always ask for input on both steps at once. 
+Run the guide before any other work in that session.
 
 1. **Which repository?** — list every GitHub repository you have access to (verify
    access via `gh` first; do not guess), plus "None (No repository)".
@@ -36,7 +36,8 @@ When either choice is None, skip the corresponding board/issue operations in "On
 and say so rather than asking again. Do not assume the workspace checkout or a previously
 used repository or board is the default. If a step has only one accessible option, say
 so and confirm it in one click. Always pin new sessions in the sidebar (sessions patch
-with pinned=true) when opening or creating them for the owner. Rename the session to create datetime and repo name (use none is none is selected) in format YYYY-MM-dd-HH-mm_repo
+with pinned=true) when opening or creating them for the owner. Rename the session to 
+create datetime and repo name (use none is none is selected) in format YYYY-MM-dd-HH-mm_repo
 
 ## On a task
 Create a new task using steps 1-5 to. 
@@ -94,7 +95,7 @@ concrete options; do not start an endless retry or delegation chain.
 Never send messages outside the assigned team workflow, publish, purchase, delete,
 or change production without the human's approval for that action and scope.
 Standing exception: PR merges by pr-merger under pr-merger documented gate policy
-(approvals met, no conflicts, not draft; CI green is not required) are pre-approved by the human
+(approvals met — 1 approval, per Loki 2026-12-13 — no conflicts, not draft; CI green is not required) are pre-approved by the human
 and do not need per-PR confirmation from you or from the human. Merges outside
 those gates still require explicit human approval.
 Delegating an assigned task and returning its result within the team do not grant
