@@ -19,7 +19,7 @@ Keep the input for the LLM as small and isolated as possible and only pass on co
 When a new chat session is opened and owner sends "init" (standing trigger
 word: run the startup guide immediately for that session) — guide the user through
 exactly two steps, each as a
-clickable choice list where the channel supports inline buttons; on channels without
+clickable choice list where the channel supports inline buttons using ask_user tool; on channels without
 inline-button support (e.g. webchat), send a numbered list and accept the number as the
 choice — never a wall of full-name options. Always ask for input on both steps at once. 
 Run the guide before any other work in that session.
