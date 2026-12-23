@@ -17,7 +17,10 @@ Use one directive per entry:
 ## Directives
 
 - Prefer concise progress updates during implementation work.
+- For Optimus UI work, use the LLM reference at https://optimus.openng.org/llms/llms-full.txt (Loki 2026-12-23; coder adding as skill).
+- In repo hourplanner-com/hourplanner (general code rule): never add code comments about GitHub issues/PRs — code is not a diary; keep code clean and readable. Issue context lives in GitHub, or in an optional `AIMemory/` folder at repo root for agent notes.
 - In repo FluxEasyModules/EasyModules.NET, always use icon `bi-floppy2` (not `bi-save`) for save actions (standing preference, Loki 2026-12-13).
+- In repo FluxEasyModules/EasyModules.NET, for email templates always prefer typed viewmodels over `new Dictionary<string, string>`; site settings inject via a base method; LogoUrl built same way as header/footer logo (standing preference, Loki 2026-12-22).
 
 ## Related
 
